@@ -11,8 +11,17 @@ const postImage10 = PlaceHolderImages.find(p => p.id === 'post-10');
 const postImage11 = PlaceHolderImages.find(p => p.id === 'post-11');
 const postImage12 = PlaceHolderImages.find(p => p.id === 'post-12');
 const postImage13 = PlaceHolderImages.find(p => p.id === 'post-13');
+const postImage14 = PlaceHolderImages.find(p => p.id === 'post-14');
 
 export const posts: Post[] = [
+  {
+    id: '14',
+    title: 'Person in a modern café',
+    category: 'GIRLS',
+    imageUrl: postImage14?.imageUrl || 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpGRma5wlYIblWQu8a_Q-W_y1fgTw0sZpWIfgVtas5b-uGkkcNX1sXeDjeUNkGE7Ca0xvHRgfg-GRMlJvRD2XH8e1K_wFdmB9xdYfxJiW5xANtfWlAvqfoT7YRNl2Aak5fJetbkKBY3JW0tWWRczoHfvqxatzs0il-IcwQsKHK6OVc3fmLwDnSNgOg2ebN/s1168/1000379120.jpg',
+    imageHint: postImage14?.imageHint || 'person cafe',
+    content: "This person inside a modern café in Dhaka, sitting by a window. The person is wearing smart-casual outfits check shirt with watch and jeans (for boys) / stylish kurti with light makeup and casual jewelry (for girls). They are holding a coffee mug with one hand, the other hand resting on the table beside a laptop and books. The warm café lights reflect on the glass window, with blurred city lights outside. Ultra-realistic indoor photography, cinematic warm tones, professional 4K detail.",
+  },
   {
     id: '13',
     title: 'Stylish man standing on river rocks',
