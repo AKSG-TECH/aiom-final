@@ -10,8 +10,17 @@ const postImage9 = PlaceHolderImages.find(p => p.id === 'post-9');
 const postImage10 = PlaceHolderImages.find(p => p.id === 'post-10');
 const postImage11 = PlaceHolderImages.find(p => p.id === 'post-11');
 const postImage12 = PlaceHolderImages.find(p => p.id === 'post-12');
+const postImage13 = PlaceHolderImages.find(p => p.id === 'post-13');
 
 export const posts: Post[] = [
+  {
+    id: '13',
+    title: 'Stylish man standing on river rocks',
+    category: 'BOYS',
+    imageUrl: postImage13?.imageUrl || 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGm9kU8TnTmDVu4WSN9uK4kWjbDazbejnQlU5SAwoaVIDJVUKBkBklj64MoD3OIxrAWQKI5ouUt5GxZb9t-Epw_nBkQN8EwNk2zEOYDc7cVXH60tfd_o4VPL51Kg9H7pb00hU_5Ma8GPAvx4H6P4B5PsGwPPsLPf8QV5pyrIzmNIZd87Gc3CThtb78S1Kd/s1168/1000379114.jpg',
+    imageHint: postImage13?.imageHint || 'man river',
+    content: "16K ultra-realistic cinematic portrait of a young stylish man standing on large river rocks beside a fast-flowing turquoise river in a scenic mountain valley. His face and hairstyle exactly match the uploaded reference image, hairstyle perfectly set, slightly facing the camera with a calm, confident smile. He stands with feet shoulder-width apart, hands clasped lightly behind his back, posture relaxed yet stylish. He wears a textured white long-sleeve crew-neck sweatshirt (loose fit), black textured joggers with drawstring waist, and classic white lace-up sneakers. Natural daylight highlights his face, outfit, and textures. Background features splashing clear water, smooth stones, and soft green trees along the riverbank. Ultra-detailed, vibrant colors, cinematic composition, realistic shadows and reflections",
+  },
   {
     id: '2',
     title: 'Stylish man in black posing against a stone wall',
