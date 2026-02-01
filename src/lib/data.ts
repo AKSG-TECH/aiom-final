@@ -12,8 +12,17 @@ const postImage11 = PlaceHolderImages.find(p => p.id === 'post-11');
 const postImage12 = PlaceHolderImages.find(p => p.id === 'post-12');
 const postImage13 = PlaceHolderImages.find(p => p.id === 'post-13');
 const postImage14 = PlaceHolderImages.find(p => p.id === 'post-14');
+const postImage15 = PlaceHolderImages.find(p => p.id === 'post-15');
 
 export const posts: Post[] = [
+  {
+    id: '15',
+    title: 'Couple hugging in front of a mirror',
+    category: 'COUPLE',
+    imageUrl: postImage15?.imageUrl || 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMrVxyNBei7hcDJxLwurteMKfbq0zos85uPPvO1XqnFSuYbljCtOZjzetXIcMzn1ruCvMqaQ948q4J6IoqeO0bmGmRZVWnDlZJse1-hbxBPeXYiymuUDSRR_Z5S9hpCsAg-i-1GGhmTDsxTYRiU5-Dk-KcHPzzbHu17_nRVGnKae7yX6Puam6Qr7BN2aVi/s1168/1000379125.jpg',
+    imageHint: postImage15?.imageHint || 'couple hugging',
+    content: "Ultra 16K-Realistic\n\nUse a reference photo, which has a 100% match to a boy's face and he is hugging his lover from behind. The girl is slightly shorter than him, her head is resting gently on his chest and is wearing a pink sari. She has one hand on her hair, and with the other hand, she is holding an orange iPhone 17 Pro Max in front of the mirror. The boy's face is half visible in the mirror's reflection, looking at the camera with a confident and seductive look",
+  },
   {
     id: '14',
     title: 'Person in a modern café',

@@ -6,13 +6,14 @@ export async function generateStaticParams() {
   const categories = [...new Set(posts.map((p) => p.category.toLowerCase()))];
   categories.push('favourites');
   categories.push('videos');
-  return categories.map((slug) => ({
+  categories.push('couple');
+  return [...new Set(categories)].map((slug) => ({
     slug,
   }));
 }
 
 export default function CategoryPage({ params }: { params: { slug:string } }) {
-  const allCategories = [...new Set(posts.map(p => p.category.toLowerCase())), 'favourites', 'videos'];
+  const allCategories = [...new Set(posts.map(p => p.category.toLowerCase())), 'favourites', 'videos', 'couple'];
   if (!allCategories.includes(params.slug)) {
     notFound();
   }

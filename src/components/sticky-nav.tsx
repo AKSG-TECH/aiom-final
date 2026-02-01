@@ -15,7 +15,7 @@ import { Home, LayoutGrid, Video } from 'lucide-react';
 import type { Post } from '@/lib/definitions';
 
 export function StickyNav({ posts }: { posts: Post[] }) {
-  const allCategories = ['BOYS', 'GIRLS', 'VIDEOS', 'Favourites'];
+  const allCategories = ['BOYS', 'GIRLS', 'COUPLE', 'VIDEOS', 'Favourites'];
 
   return (
     <nav className="sticky bottom-0 z-50 w-full border-t bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 md:hidden">

@@ -5,7 +5,7 @@ import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import Link from 'next/link';
 
 export function BlogSidebar() {
-  const allDisplayCategories = ['BOYS', 'GIRLS', 'VIDEOS', 'Favourites'];
+  const allDisplayCategories = ['BOYS', 'GIRLS', 'COUPLE', 'VIDEOS', 'Favourites'];
 
   return (
     <div className="space-y-8">

@@ -6,7 +6,7 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetClose 
 import Link from 'next/link';
 
 export function Header() {
-  const categories = ['BOYS', 'GIRLS', 'VIDEOS'];
+  const categories = ['BOYS', 'GIRLS', 'COUPLE', 'VIDEOS'];
 
   const mainNavLinks = [
     { href: '/', label: 'HOME' },
